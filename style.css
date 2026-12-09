@@ -1,0 +1,233 @@
+
+/* General Styling */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f0f8ff;
+    color: #333;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Header */
+
+header {
+    background-color: #164e63;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding: 10px 20px;
+    border-radius: 8px;
+}
+
+nav a:hover {
+    background-color: #f4a261;
+    color: #164e63;
+}
+
+/* Welcome Section */
+
+.welcome {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.welcome h2 {
+    color: #164e63;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.welcome p {
+    max-width: 700px;
+    margin: 0 auto 25px;
+}
+
+.welcome img {
+    width: 80%;
+    max-width: 900px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* About Section */
+
+.about {
+    background-color: #dff3f3;
+    text-align: center;
+    padding: 40px 20px;
+    margin: 20px;
+    border-radius: 12px;
+}
+
+.about h2 {
+    color: #164e63;
+    margin-bottom: 15px;
+}
+
+/* Dream Destinations */
+
+.dream {
+    text-align: center;
+    padding: 35px;
+}
+
+.dream h2 {
+    color: #164e63;
+}
+
+.dream ul {
+    list-style-position: inside;
+    margin: 20px;
+}
+
+/* Button */
+
+.button {
+    display: inline-block;
+    background-color: #e76f51;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background-color: #164e63;
+    transform: scale(1.05);
+}
+
+/* Destinations Page */
+
+.main-title {
+    text-align: center;
+    color: #164e63;
+    font-size: 32px;
+    margin-top: 35px;
+}
+
+.intro {
+    text-align: center;
+    margin: 15px;
+}
+
+/* Flexbox Cards */
+
+.destination-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background-color: white;
+    width: 300px;
+    padding: 20px;
+    border: 2px solid #dff3f3;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.card h2 {
+    color: #164e63;
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+.card h3 {
+    color: #e76f51;
+    margin-top: 15px;
+}
+
+.card ul {
+    padding-left: 20px;
+}
+
+/* Back Home */
+
+.back-home {
+    text-align: center;
+    margin: 30px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #164e63;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    .destination-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 350px;
+    }
+
+    .welcome img {
+        width: 100%;
+        height: 250px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+}
